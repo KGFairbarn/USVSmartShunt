@@ -1,0 +1,4 @@
+{
+    "python.terminal.useEnvFile": true,
+    "openscad.launchPath": "C:\\Program Files\\OpenSCAD (Nightly)\\openscad.exe"
+}
